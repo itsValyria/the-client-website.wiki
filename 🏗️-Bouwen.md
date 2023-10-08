@@ -17,7 +17,7 @@ Na de feedback van Joost ben ik opnieuw begonnen, maar dan mobile first.
 
 <img width="300" alt="image" src="https://github.com/itsValyria/the-client-website/assets/76444716/13efa180-8fab-4c9f-85ab-cf0ccb06f95c">
 
-# 📅 XX-10-2023 | V2 - Responsive
+# 📅 08-10-2023 | V2 - Responsive
 Na het mobile first design, is de website nu ook responsive op small, medium, large en x-large devices.
 
 [PLACE IMAGES]
