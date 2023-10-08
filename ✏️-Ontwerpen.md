@@ -16,7 +16,7 @@ Op de breakdownschets staat feedback van twee tweedejaars studenten, en voor all
 ### Feedback
 <img width="485" alt="image" src="https://github.com/itsValyria/the-client-website/assets/76444716/bcfed508-1774-4ca6-84c5-a3ebb8b39964">
 
-# 📅 06-10-2023 | V2 | Media Query Schetsen
+# 📅 08-10-2023 | V2 | Media Query Schetsen
 In V2 ben ik opnieuw begonnen, en dan wel met een ```Mobile first``` design. Hieronder vind je de schets van de ```media queries``` die nodig waren deze site fully responsive te maken.
 
 [PLACE IMAGE]
