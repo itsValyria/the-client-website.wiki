@@ -18,6 +18,18 @@ Na de feedback van Joost ben ik opnieuw begonnen, maar dan mobile first.
 <img width="300" alt="image" src="https://github.com/itsValyria/the-client-website/assets/76444716/13efa180-8fab-4c9f-85ab-cf0ccb06f95c">
 
 # 📅 08-10-2023 | V2 - Responsive
-Na het mobile first design, is de website nu ook responsive op small, medium, large en x-large devices.
+Na het mobile first design, is de website nu ook responsive op small, medium, large en x-large devices. <br>
+Hieronder zie je de images met hoe het per device is geworden, ben je nou meer benieuwd naar de code? Check dan de [Read Me](https://github.com/itsValyria/the-client-website/blob/main/README.md)!
 
-[PLACE IMAGES]
+### Small (Phone)
+![image](https://github.com/itsValyria/the-client-website/assets/76444716/cf075c81-9964-4245-8cdd-103f151b0b16)
+
+### Medium (Tablet)
+![image](https://github.com/itsValyria/the-client-website/assets/76444716/f4a49ad2-678c-4135-850e-43b561aa387d)
+
+### Large (Laptop)
+![image](https://github.com/itsValyria/the-client-website/assets/76444716/5610cacf-b962-43d5-ad03-eb40af816a77)
+
+### XL (PC)
+![image](https://github.com/itsValyria/the-client-website/assets/76444716/d1f6971d-bf74-49bc-8bb8-e0991369726b)
+
