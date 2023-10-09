@@ -33,3 +33,15 @@ Hieronder zie je de images met hoe het per device is geworden, ben je nou meer b
 ### XL (PC)
 ![image](https://github.com/itsValyria/the-client-website/assets/76444716/d1f6971d-bf74-49bc-8bb8-e0991369726b)
 
+# 📅 09-10-2023 | 5 code conventions
+
+Na de talk van vandaag heb ik 5 code conventions uitgekozen die ik in mijn code ga toepassen:
+1. 2 space indents
+2. Only lowercase
+3. Validate HTML
+4. Semantic tag usage
+5. Don't use entity references
+
+# 📅 09-10-2023 | Responsive 404 page
+
+Als placeholder heb ik een 404 error pagina, en deze heb ik vandaag responsive gemaakt. Bij het testen van de site kwam ik er achter dat ik dit was vergeten.
