@@ -12,5 +12,4 @@
 
 ## 📝 Reflectie & Review
 
-> [🔎  Reflectie](https://github.com/itsValyria/the-client-website/wiki/%F0%9F%94%8E--Reflectie) <br>
 > [✨ Review](https://github.com/itsValyria/the-client-website/wiki/%E2%9C%A8-Sprint-Review)
