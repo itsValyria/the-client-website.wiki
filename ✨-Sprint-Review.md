@@ -1,3 +1,9 @@
 # 📅 12-10-2023 | Review met opdrachtgever
 
 ![Untitled_Artwork](https://github.com/itsValyria/the-client-website/assets/76444716/f075667c-ab36-47ee-adc6-84e4a0728ed9)
+
+Bij de sprint review met Myrna heeft iedereen zijn of haar website aan Myrna laten zien. Later zou Myrna ons via de mail 1 op 1 gerichte feedback geven.
+
+# 📅 XX-10-2023 | Feedback Myrna
+
+[insert email]
